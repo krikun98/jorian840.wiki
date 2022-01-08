@@ -1,3 +1,5 @@
+Prices are in USD unless mentioned otherwise.
+
 | Type                 | Value                | Package                             | Per half  | Price | Shipping | In pack | Link                                                                                                                                              |
 | -------------------- | -------------------- | ----------------------------------- | ----------------- | ----- | -------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Diode                | MBR0540WS            | D\_SOD-323\_HandSoldering           | 1                 | 0,85  | 1,08     | 100     | [Link](https://aliexpress.com/item/4000917132519.html)                                                                                             |
@@ -35,6 +37,6 @@
 | CR2032           |   220 mAh  | 233050           |  310 mAh   | LIR2032          |   40 mAh   |
 | ---------------- | ---------- | ---------------- | ---------- | ---------------- | ---------- |
 | Price per board: | 26,7642    | Price per board: | 32,3238    | Price per board: | 27,6814    |
-| Price in rub:    | 2019,35889 | Price in rub:    | 2438,83071 | Price in rub:    | 2088,56163 |
+| Price in RUB:    | 2019,35889 | Price in RUB:    | 2438,83071 | Price in RUB:    | 2088,56163 |
 
 For info on cutting plates/cases - search locally or refer to [Joric's wonderful wiki](https://github.com/joric/jorne/wiki#cases).
