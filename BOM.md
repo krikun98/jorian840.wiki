@@ -1,4 +1,4 @@
-Prices are in USD unless mentioned otherwise.
+Prices are in USD unless mentioned otherwise. Shipping is calculated for me in Russia, it will probably be different for you.
 
 | Type                 | Value                | Package                             | Per half  | Price | Shipping | In pack | Link                                                                                                                                              |
 | -------------------- | -------------------- | ----------------------------------- | ----------------- | ----- | -------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
